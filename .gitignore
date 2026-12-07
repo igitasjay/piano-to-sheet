@@ -1,0 +1,21 @@
+# Large or generated files
+data/
+*.wav
+*.mp3
+*.flac
+*.pt
+*.ckpt
+*.onnx
+!app/models/*.onnx
+
+# Python
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+
+# JavaScript
+node_modules/
+dist/
+
+# macOS
+.DS_Store
