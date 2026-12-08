@@ -33,6 +33,10 @@ Each lesson follows the same order: the problem, my first guess, where the guess
 | 22 | Piano inside a full song | Drums and vocals confuse the model | Stem separation with Demucs | Song-to-sheet mode for files |
 | 23 | Review | | Every concept, located in the finished app | |
 
+## Change on 2026-12-08: jump to training
+
+I asked to go straight to the training part. Lessons 1–3 are finished by Claude without lessons (Listen button, waveform, and later the rule-based detector, which is still needed as the score to beat in Lesson 11). The spectrogram (Lesson 4) is taught in short form at the start of Section B, because it is the model's input. New order: spectrogram (short), then Lesson 5 onward. Teaching style for Python: fewer code blanks, more running code and reading results, with me making the decisions.
+
 ## Decisions made during setup
 
 - **Web app, not native mobile.** Browsers can use the microphone, and the same page runs on a phone.

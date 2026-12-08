@@ -17,7 +17,7 @@ let samples = null;      // the list where the latest samples are stored
 
 
 // ---------------------------------------------------------------------
-// YOUR CODE, BLANK 1
+// BLANK 1 (filled in by Claude when we moved to the training section)
 // A sample is a number from -1 to +1.
 // The canvas is `height` pixels tall. On a canvas, y = 0 is the TOP edge
 // and y = height is the BOTTOM edge.
@@ -27,19 +27,19 @@ let samples = null;      // the list where the latest samples are stored
 //   sample = -1  is drawn at the bottom edge
 // ---------------------------------------------------------------------
 function sampleToY(sample, height) {
-  return 0; // replace 0 with your formula
+  return (1 - sample) * height / 2;
 }
 
 
 // ---------------------------------------------------------------------
-// YOUR CODE, BLANK 2
+// BLANK 2 (filled in by Claude when we moved to the training section)
 // The screen shows `sampleCount` samples. The microphone takes
 // `sampleRate` samples per second.
 // Return how many milliseconds of sound are on the screen.
 // (1 second = 1000 milliseconds)
 // ---------------------------------------------------------------------
 function millisecondsOnScreen(sampleCount, sampleRate) {
-  return 0; // replace 0 with your formula
+  return (sampleCount / sampleRate) * 1000;
 }
 
 
