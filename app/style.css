@@ -1,0 +1,31 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 0;
+  padding: 24px;
+  background: #fafafa;
+  color: #1a1a1a;
+}
+main {
+  max-width: 800px;
+  margin: 0 auto;
+}
+button {
+  font-size: 18px;
+  padding: 10px 24px;
+  border-radius: 8px;
+  border: 1px solid #1a1a1a;
+  background: #1a1a1a;
+  color: white;
+  cursor: pointer;
+}
+button:disabled {
+  background: #666;
+  border-color: #666;
+  cursor: default;
+}
+canvas {
+  width: 100%;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
